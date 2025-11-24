@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no">
+  <meta property='og:type' content='website'>
+  <meta property='og:title' content='Eshima Yoshi ポートフォリオ'>
+  <meta property='og:url' content='https://eshimagure.github.io/ygo_rd_SoloTool_pre'>
+  <meta property='og:description' content='Eshima Yoshiのポートフォリオサイトです。'>
+  <meta property="og:image" content="img/ogp.png">
+  <meta name="description" content="Eshima Yoshiのポートフォリオサイトです" />
+  <title>WORKS 遊戯王ラッシュデュエル一人回しツール Pre版</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Material+Icons+Outlined" rel="stylesheet">
+  <link href="css/ress.css" media="all" rel="stylesheet" type="text/css" />
+  <link href="css/style.css" media="all" rel="stylesheet" type="text/css" />
+  <link rel="shortcut icon" href="img/favicon.ico" />
+  <link rel=”canonical” href="https://eshimagure.github.io/ygo_rd_SoloTool_pre" />
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <!-- header -->
+    <header class="header ">
+      <div class="container">
+        <h1 class="header-logo">
+          <a href=".">Eshima Yoshi</a>
+        </h1>
+        <nav class="gnav">
+          <ul class="gnav-list">
+            <li class="gnav-item"><a href="./#works">WORKS</a></li>
+            <li class="gnav-item"><a href="./#skill">SKILL</a></li>
+            <li class="gnav-item"><a href="./#about">ABOUT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- /header -->
+
+    <main class="content">
+
+      <article class="article">
+        <div class="article-container">
+          <h2 class="article-title">遊戯王ラッシュデュエル一人回しツール Pre版</h2>
+          <div class="article-body">
+            <p>
+              <img src="img/works-02.jpg" alt="">
+            </p>
+            <p>
+              遊戯王ニューロン(公式サポートアプリ)で作成したデッキ画像から、デッキ内容を読み込んで一人回しができます。</p>
+            <h3>URL</h3>
+              <p>
+                <a href="https://eshimagure.github.io/ygo_rd_SoloTool_pre" target="_blank" rel="noopener" class="works-url">https://eshimagure.github.io/ygo_rd_SoloTool_pre</a>（デモサイト）<br>
+                <a href="https://github.com/eshimagure/ygo_rd_SoloTool_pre" target="_blank" rel="noopener" class="works-url">GitHub</a>
+              </p>
+              <p></p>
+            <h3>使用技術</h3>
+              <p>TypeScript</p>
+            <h3>担当</h3>
+              <p>デザイン・コーディング</p>
+              <p>UIデザインについては Duel Simulator(https://duel-simulator.miyauchidp.dev/)様を参考にさせていただいております。</p>
+            <h3>サイトの目的</h3>
+              <p>
+                遊戯王ラッシュデュエルプレイヤーが、手元にカードがなくても手軽に一人回しできる。
+              </p>
+            <h3>ターゲット</h3>
+              <p>遊戯王ラッシュデュエルプレイヤー</p>
+            <h3>デザインについて</h3>
+            <p>
+              機能ボタンの位置や、操作のわかりやすさを心掛けた。
+              特にボタンがユーザーの操作を阻害することないよう、位置やサイズの設定に気を付けた。
+              色々なデバイスで使用される事を想定し、どんな画面サイズでも画面が崩れないよう気を付けた。
+            </p>
+            <h3>コーディングについて</h3>
+            <p>
+              <span class="indent"></span>ルールに準じた挙動を実現するために、まず最初に仕様を整理してから丁寧にコーディングをする事を心掛けた。
+              <span class="indent"></span>デッキ画像情報を読み込むためのOCR、デッキ画像切り出しのロジックをどうするかなど、とにかくわからない事の方が多い状態から一つずつ解消して進めた。
+              <span class="indent"></span>OCR機能の実装や、Canvas APIを用いた画像切り出しロジックの構築など、技術的な挑戦を多く盛り込んだ。複雑な状態管理が必要となるため、TypeScriptの型定義を活用して開発効率とコードの安全性を担保している。
+              <span class="indent"></span>最終目標は相手のデッキもセットし2デッキ分を一人回しする事なので、本番環境用のものを作成中。
+            </p>
+          </div>
+          <div class="home-link">
+            <a href="./#works">Works一覧へ</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="page-top" id="js-page-top">
+        <span class="material-icons-outlined">expand_less</span>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="copyright">&copy;Eshima Yoshi</div>
+    </footer>
+    <!-- /footer -->
+
+  </div>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script type='text/javascript' src="js/script.js"></script>
+</body>
+</html>

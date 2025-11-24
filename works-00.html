@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no">
+  <meta property='og:type' content='website'>
+  <meta property='og:title' content='Eshima Yoshi ポートフォリオ'>
+  <meta property='og:url' content='https://eshimagure.github.io/ygo_rd_CardGenerator'>
+  <meta property='og:description' content='Eshima Yoshiのポートフォリオサイトです。'>
+  <meta property="og:image" content="img/ogp.png">
+  <meta name="description" content="Eshima Yoshiのポートフォリオサイトです" />
+  <title>WORKS 遊戯王ラッシュデュエル風カードジェネレーター</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Material+Icons+Outlined" rel="stylesheet">
+  <link href="css/ress.css" media="all" rel="stylesheet" type="text/css" />
+  <link href="css/style.css" media="all" rel="stylesheet" type="text/css" />
+  <link rel="shortcut icon" href="img/favicon.ico" />
+  <link rel="canonical" href="https://eshimagure.github.io/ygo_rd_CardGenerator" />
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <!-- header -->
+    <header class="header ">
+      <div class="container">
+        <h1 class="header-logo">
+          <a href=".">Eshima Yoshi</a>
+        </h1>
+        <nav class="gnav">
+          <ul class="gnav-list">
+            <li class="gnav-item"><a href="./#works">WORKS</a></li>
+            <li class="gnav-item"><a href="./#skill">SKILL</a></li>
+            <li class="gnav-item"><a href="./#about">ABOUT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- /header -->
+
+    <main class="content">
+      <article class="article">
+        <div class="article-container">
+          <h2 class="article-title">遊戯王ラッシュデュエル風カードジェネレーター</h2>
+          <div class="article-body">
+            <p>
+              <img src="img/works-00.jpg" alt="">
+            </p>
+            <p>
+              画像一つで遊戯王ラッシュデュエル風カードの画像を作成できるジェネレーターです。
+            </p>
+            <h3>URL</h3>
+              <p>
+                <a href="https://eshimagure.github.io/ygo_rd_CardGenerator" target="_blank" rel="noopener" class="works-url">https://eshimagure.github.io/ygo_rd_CardGenerator</a>（デモサイト）<br>
+                <a href="https://github.com/eshimagure/ygo_rd_CardGenerator" target="_blank" rel="noopener" class="works-url">GitHub</a>
+              </p>
+            <h3>使用技術</h3>
+              <p>JavaScript</p>
+            <h3>担当</h3>
+              <p>デザイン・コーディング</p>
+            <h3>サイトの目的</h3>
+              <p>手軽にオリジナルカードを作成して、ファン同士の交流のきっかけになればと思い作成。</p>
+            <h3>ターゲット</h3>
+              <p>遊戯王ラッシュデュエルファン</p>
+            <h3>デザインについて</h3>
+              <p>
+                <span class="indent"></span>スマートフォンで見た場合、画面が縦長になってしまい編集しづらいと考えたため、アコーディオンを実装するなどユーザー側のストレスを軽減する工夫を行った。<br>
+                <span class="indent"></span>権利的にOKなフリーフォントでは再現に限界があったため、数字やアルファベットのフォントを一部自作した。
+              </p>
+            <h3>コーディングについて</h3>
+              <p>
+                <span class="indent"></span>カードの枠組み部分を画像とcss（borderプロパティ等）を駆使して作成するのに苦労した。<br>
+                <span class="indent"></span>当初はカード枠の色変更を 画像＋ mask-imageプロパティで実装しようとしたが、画像出力に使用している html2canvas.js がmask-image をサポートしていなかった。そのためカード部分の作成・調整に特に注力した。<br>
+                <span class="indent"></span>文字の大きさや位置についての細かい微調整、記入された文字をリアルタイムで反映できるようにするのにもこだわった。<br>
+              </p>
+              </p>
+                <span class="indent"></span>JavaScript学習初期に作成したため、現在は保守性とパフォーマンス向上のためにReactを用いた再構築を進めています。
+              </p>
+          </div>
+          <div class="home-link">
+            <a href="./#works">Works一覧へ</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="page-top" id="js-page-top">
+        <span class="material-icons-outlined">expand_less</span>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="copyright">&copy;Eshima Yoshi</div>
+    </footer>
+    <!-- /footer -->
+
+  </div>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script type='text/javascript' src="js/script.js"></script>
+</body>
+</html>
